@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  width: 100%;
+  top: 0;
+  position: fixed;
+  background-color: #333;
+  overflow: hidden;
+  height: 56px;
+  z-index: 10;
+}
+
+.title {
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 28px;
+  position: fixed;
+  top: 7px;
+  left: 28px;
+}
+
+.heading {
+  position: relative;
+  top: 80px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 32px;
+}
+
+.option {
+  position: relative;
+  top: 100px;
+  width: 65px;
+  height: 30px;
+  margin: 5px;
+  color: #fff;
+  background-color: #0078f7;
+  border-radius: 8px;
+  border: 1px solid #0078f7;
+}
+
+.option:hover {
+  background-color: #fff;
+  color: #0078f7;
+}
+
+.base-curr {
+  position: relative;
+  top: 120px;
+}
+
+table {
+  position: relative;
+  top: 150px;
+  width: 80%;
+  margin-left: auto;
+  margin-right: auto;
+  border-collapse: collapse;
+}
+
+tr {
+  height: 30px;
+}
+
+tr:nth-child(even) {
+  background-color: lightgray;
+}
+
+.App {
+  text-align: center;
+}
+
